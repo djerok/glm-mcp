@@ -1,5 +1,7 @@
 # glm-mcp — GLM as a cheap delegate for your AI coding agent
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-djerok-glm-mcp-92eecc8b/badge.svg)](https://www.tensorblock.co/mcp/servers/github-djerok-glm-mcp-92eecc8b)
+
 **GLM** (Zhipu / Z.ai) as a **~10x cheaper** delegate for your AI coding agent. Your expensive
 main model — **Claude Opus**, **Copilot's** default, or **Codex** — orchestrates and reviews; **GLM** does
 the actual work, billed on cheap GLM tokens. GLM exposes an Anthropic-compatible `/v1/messages`
